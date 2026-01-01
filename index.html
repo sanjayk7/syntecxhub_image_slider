@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <img src="arrow.jpg" alt="" class="left-arrow">
+        <div class="gallary">
+        <div class="image-slider">
+            <img src="image1.jpg" alt="" class="slide ">
+            <img src="image2.jpg" alt="" class="slide " >
+            <img src="image3.jpg" alt="" class="slide " >
+            <img src="image4.jpg" alt="" class="slide " >
+            <img src="image5.jpg" alt="" class="slide ">
+        </div>
+        <div class="group-dots">
+        <div class="dots">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+        </div>
+       <!-- image slider end -->
+    </div>
+    <!-- gallary end -->
+    <img src="arrow.jpg" alt="" class="right-arrow">
+    </div> 
+    <!-- container end  -->
+    <script src="script.js"></script>
+</body>
+</html>

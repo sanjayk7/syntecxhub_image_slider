@@ -1,0 +1,149 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #a5a0a0;
+  background-repeat: no-repeat;
+}
+.container {
+  width: 700px;
+  height: 400px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+ 
+}
+
+.left-arrow,
+.right-arrow {
+  width: 70px;
+  height: 70px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.left-arrow {
+  margin-right: 20px;
+  transform: rotate(180deg);
+}
+
+.right-arrow {
+  margin-left: 20px;
+}
+
+
+.gallary {
+  width: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+
+.image-slider {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.image-slider img {
+  min-width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid #4b4949;
+}
+
+
+.image-slider img:hover {
+  transform: scale(1.03);
+}
+
+.group-dots {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dots span {
+  width: 12px;
+  height: 12px;
+  background: #141414;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.dots span.active {
+  background: #e40909;
+}
+
+/* ----------responsive for  TABLET ---------- */
+@media (max-width: 750px) {
+  .container {
+    width: 95%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .gallary {
+    width: 300px;
+  }
+
+  .image-slider img {
+    min-width: 300px;
+    height: 220px;
+  }
+
+  .left-arrow,
+  .right-arrow {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* ---------- responsive for MOBILE ---------- */
+@media (max-width: 430px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .gallary {
+    width: 100%;
+  }
+
+  .image-slider img {
+    min-width: 100%;
+    height: auto;
+  }
+
+  .left-arrow,
+  .right-arrow {
+    width: 40px;
+    height: 40px;
+    margin: 10px;
+  }
+}
